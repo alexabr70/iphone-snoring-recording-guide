@@ -1,11 +1,25 @@
-# How to Record Snoring on iPhone Without a Subscription & Sleep Doctor Checklist (EN / RU)
+# How to Record Snoring on iPhone Without a Subscription & Free Sleep Tools (8 Languages)
 
-A practical guide to recording snoring on iPhone locally without a paid subscription, separating your snoring from a partner's, plus printable Markdown checklists for preparing for a doctor or sleep specialist visit.
+A practical guide to recording snoring on iPhone locally without a paid subscription, separating your snoring from a partner's, plus free zero-tracking browser tools and printable checklists for preparing for a doctor or sleep specialist visit.
 
-> **Interactive tools & full guide:**
-> - English: [How to Record Snoring on iPhone](https://sonya-sleep.pages.dev/guides/record-snoring-iphone/) · [Printable Sleep Doctor Checklist](https://sonya-sleep.pages.dev/sleep-doctor-checklist/)
-> - Русский: [Как записать храп на iPhone](https://sonya-sleep.pages.dev/ru/guides/record-snoring-iphone/) · [Памятка к сомнологу](https://sonya-sleep.pages.dev/ru/sleep-doctor-checklist/)
-> - Private iPhone app (free playback of every clip, on-device audio, no account): [Sonya on the App Store](https://apps.apple.com/app/id6804438735)
+> **Free browser tools & full guide (`sonya.okiapps.com`):**
+> - [How to Record Snoring on iPhone (Full Guide)](https://sonya.okiapps.com/guides/record-snoring-iphone/)
+> - [Free Sleep Cycle & Wake-Up Time Calculator (90-Minute Cycles)](https://sonya.okiapps.com/sleep-cycle-calculator/)
+> - [Free STOP-Bang Snoring & Sleepiness Risk Self-Check (8 Questions)](https://sonya.okiapps.com/snore-risk-check/)
+> - [Free Printable Sleep Doctor Visit Checklist (PDF)](https://sonya.okiapps.com/sleep-doctor-checklist/)
+> - [Honest Comparison: Sonya vs SnoreLab vs Sleep Cycle](https://sonya.okiapps.com/compare/)
+> - [How Sonya Works & FAQ](https://sonya.okiapps.com/how-it-works/)
+> - Private iPhone app (iOS 17+, free playback of every clip, on-device audio, no account): [Sonya on the App Store](https://apps.apple.com/app/id6804438735)
+
+## Available Web Languages (8 Languages with Guides & Tools)
+- **English:** [sonya.okiapps.com/](https://sonya.okiapps.com/) · [Guide](https://sonya.okiapps.com/guides/record-snoring-iphone/) · [Sleep Cycles](https://sonya.okiapps.com/sleep-cycle-calculator/) · [STOP-Bang](https://sonya.okiapps.com/snore-risk-check/)
+- **Русский:** [sonya.okiapps.com/ru/](https://sonya.okiapps.com/ru/) · [Руководство](https://sonya.okiapps.com/ru/guides/record-snoring-iphone/) · [Циклы сна](https://sonya.okiapps.com/ru/sleep-cycle-calculator/) · [STOP-Bang](https://sonya.okiapps.com/ru/snore-risk-check/)
+- **简体中文:** [sonya.okiapps.com/zh-hans/](https://sonya.okiapps.com/zh-hans/) · [指南](https://sonya.okiapps.com/zh-hans/guides/record-snoring-iphone/) · [睡眠周期计算器](https://sonya.okiapps.com/zh-hans/sleep-cycle-calculator/) · [STOP-Bang](https://sonya.okiapps.com/zh-hans/snore-risk-check/)
+- **日本語:** [sonya.okiapps.com/ja/](https://sonya.okiapps.com/ja/) · [ガイド](https://sonya.okiapps.com/ja/guides/record-snoring-iphone/) · [睡眠サイクル計算](https://sonya.okiapps.com/ja/sleep-cycle-calculator/) · [STOP-Bang](https://sonya.okiapps.com/ja/snore-risk-check/)
+- **Türkçe:** [sonya.okiapps.com/tr/](https://sonya.okiapps.com/tr/) · [Rehber](https://sonya.okiapps.com/tr/guides/record-snoring-iphone/) · [Uyku Döngüsü](https://sonya.okiapps.com/tr/sleep-cycle-calculator/) · [STOP-Bang](https://sonya.okiapps.com/tr/snore-risk-check/)
+- **Deutsch:** [sonya.okiapps.com/de-de/](https://sonya.okiapps.com/de-de/) · [Anleitung](https://sonya.okiapps.com/de-de/guides/record-snoring-iphone/) · [Schlafzyklus-Rechner](https://sonya.okiapps.com/de-de/sleep-cycle-calculator/) · [STOP-Bang](https://sonya.okiapps.com/de-de/snore-risk-check/)
+- **Français:** [sonya.okiapps.com/fr-fr/](https://sonya.okiapps.com/fr-fr/) · [Guide](https://sonya.okiapps.com/fr-fr/guides/record-snoring-iphone/) · [Cycles de sommeil](https://sonya.okiapps.com/fr-fr/sleep-cycle-calculator/) · [STOP-Bang](https://sonya.okiapps.com/fr-fr/snore-risk-check/)
+- **Tiếng Việt:** [sonya.okiapps.com/vi/](https://sonya.okiapps.com/vi/) · [Hướng dẫn](https://sonya.okiapps.com/vi/guides/record-snoring-iphone/) · [Chu kỳ giấc ngủ](https://sonya.okiapps.com/vi/sleep-cycle-calculator/) · [STOP-Bang](https://sonya.okiapps.com/vi/snore-risk-check/)
 
 ## Quick Nightstand Setup
 1. Place your iPhone flat on your side nightstand, **40–80 cm** from your pillow, with the **bottom microphone pointed toward you** (never under the pillow).
@@ -18,14 +32,16 @@ A practical guide to recording snoring on iPhone locally without a paid subscrip
 - `sleep-doctor-checklist-ru.md` — печатная памятка для визита к врачу или сомнологу (Русский).
 
 ## Disclaimer
-An iPhone recording cannot diagnose obstructive sleep apnea or any medical condition. If recordings show gasping, choking, breathing pauses, or you experience heavy daytime sleepiness, consult a doctor.
+An iPhone recording and the STOP-Bang self-check questionnaire cannot diagnose obstructive sleep apnea or any medical condition. If recordings show gasping, choking, breathing pauses, or you experience heavy daytime sleepiness, consult a doctor.
 
 ---
 
-# Как записать храп на iPhone без платной подписки и памятка к сомнологу
+# Как записать храп на iPhone без платной подписки и бесплатные инструменты сна
 
-Практическая инструкция по записи храпа на iPhone с локальным хранением звука, советы по отделению храпа партнёра и печатные бланки подготовки к приёму врача.
+Практическая инструкция по записи храпа на iPhone с локальным хранением звука, советы по отделению храпа партнёра, браузерные калькуляторы и печатные бланки подготовки к приёму врача.
 
-- Полное руководство: [sonya-sleep.pages.dev/ru/guides/record-snoring-iphone](https://sonya-sleep.pages.dev/ru/guides/record-snoring-iphone/)
-- Интерактивная памятка в браузере (печать / PDF): [sonya-sleep.pages.dev/ru/sleep-doctor-checklist](https://sonya-sleep.pages.dev/ru/sleep-doctor-checklist/)
-- Приложение для iPhone с бесплатным прослушиванием всех эпизодов: [Sonya в App Store](https://apps.apple.com/app/id6804438735)
+- Полное руководство: [sonya.okiapps.com/ru/guides/record-snoring-iphone/](https://sonya.okiapps.com/ru/guides/record-snoring-iphone/)
+- Калькулятор циклов сна и времени подъёма (90 минут): [sonya.okiapps.com/ru/sleep-cycle-calculator/](https://sonya.okiapps.com/ru/sleep-cycle-calculator/)
+- Тест оценки риска храпа STOP-Bang (8 вопросов): [sonya.okiapps.com/ru/snore-risk-check/](https://sonya.okiapps.com/ru/snore-risk-check/)
+- Интерактивная памятка к сомнологу (печать / PDF): [sonya.okiapps.com/ru/sleep-doctor-checklist/](https://sonya.okiapps.com/ru/sleep-doctor-checklist/)
+- Приложение для iPhone с бесплатным прослушиванием всех эпизодов: [Sonya в App Store](https://apps.apple.com/app/id6804438735) · [Витрина OkiApps](https://okiapps.com/)
