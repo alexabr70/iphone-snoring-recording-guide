@@ -3,6 +3,7 @@
 A practical guide to recording snoring on iPhone locally without a paid subscription, separating your snoring from a partner's, plus free zero-tracking browser tools and printable checklists for preparing for a doctor or sleep specialist visit.
 
 > **Free browser tools & full guide (`sonya.okiapps.com`):**
+> - [Sleep Cycle Planners & Snoring Checklists (25 Interactive Guides)](https://sonya.okiapps.com/sleep/)
 > - [How to Record Snoring on iPhone (Full Guide)](https://sonya.okiapps.com/guides/record-snoring-iphone/)
 > - [Free Sleep Cycle & Wake-Up Time Calculator (90-Minute Cycles)](https://sonya.okiapps.com/sleep-cycle-calculator/)
 > - [Free STOP-Bang Snoring & Sleepiness Risk Self-Check (8 Questions)](https://sonya.okiapps.com/snore-risk-check/)
@@ -40,6 +41,7 @@ An iPhone recording and the STOP-Bang self-check questionnaire cannot diagnose o
 
 Практическая инструкция по записи храпа на iPhone с локальным хранением звука, советы по отделению храпа партнёра, браузерные калькуляторы и печатные бланки подготовки к приёму врача.
 
+- Планировщики циклов сна и чеклисты храпа (25 интерактивных страниц, EN): [sonya.okiapps.com/sleep/](https://sonya.okiapps.com/sleep/)
 - Полное руководство: [sonya.okiapps.com/ru/guides/record-snoring-iphone/](https://sonya.okiapps.com/ru/guides/record-snoring-iphone/)
 - Калькулятор циклов сна и времени подъёма (90 минут): [sonya.okiapps.com/ru/sleep-cycle-calculator/](https://sonya.okiapps.com/ru/sleep-cycle-calculator/)
 - Тест оценки риска храпа STOP-Bang (8 вопросов): [sonya.okiapps.com/ru/snore-risk-check/](https://sonya.okiapps.com/ru/snore-risk-check/)
