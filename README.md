@@ -12,7 +12,7 @@ A practical guide to recording snoring on iPhone locally without a paid subscrip
 > - [Free Printable Sleep Doctor Visit Checklist (PDF)](https://sonya.okiapps.com/sleep-doctor-checklist/)
 > - [Honest Comparison: Sonya vs SnoreLab vs Sleep Cycle](https://sonya.okiapps.com/compare/)
 > - [How Sonya Works & FAQ](https://sonya.okiapps.com/how-it-works/)
-> - Private iPhone app (iOS 17+, 15–20 s morning recap, last 3 nights, top highlight episode each night & up to 3 pinned clips free, on-device audio, no account): [Sonya on the App Store](https://apps.apple.com/app/id6804438735?pt=128875023&ct=github-sonya-en&mt=8)
+> - Private iPhone app (iOS 17+, 100% on-device audio, no account; free 7 calendar days history, 1 top clip/night & up to 3 pinned clips; 15–20 s morning recap & audio export in Premium): [Sonya on the App Store](https://apps.apple.com/app/id6804438735?pt=128875023&ct=github-sonya-en&mt=8)
 
 ## Available Web Languages (8 Languages with Guides & Tools)
 - **English:** [sonya.okiapps.com/](https://sonya.okiapps.com/) · [Guide](https://sonya.okiapps.com/guides/record-snoring-iphone/) · [Sleep Cycles](https://sonya.okiapps.com/sleep-cycle-calculator/) · [STOP-Bang](https://sonya.okiapps.com/snore-risk-check/)
